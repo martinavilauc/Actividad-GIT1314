@@ -1,6 +1,6 @@
-| Nombre  | Usuario Github | Correo|
+| Nombre  | Usuario Github | Correo |
 
-| ------------- |:-------------:|:---------|
+| ------------- |:-------------:|:---------:|
 
-| Martin Avila    | martinavilauc   | martin.avila@estudiante.uc.cl|
+| Martin Avila    | martinavilauc   | martin.avila@estudiante.uc.cl |
 
